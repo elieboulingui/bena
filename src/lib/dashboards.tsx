@@ -243,11 +243,11 @@ export const PROFILE_DASHBOARDS: Record<ProfileSlug, ProfileDashboardMeta> = {
     ],
     sections: ["recherche", "candidatures"],
   },
-  "institution-publique": {
-    slug: "institution-publique",
-    label: "Institution publique",
-    profileType: "Institution publique",
-    memberSlug: "minagri",
+  entreprise: {
+    slug: "entreprise",
+    label: "Entreprise",
+    profileType: "Entreprise",
+    memberSlug: "benagroup",
     tagline: "Pilotez les appels, accompagnez les acteurs et suivez l'impact.",
     primaryAction: { label: "Publier un appel", href: "/appels-offres" },
     stats: [

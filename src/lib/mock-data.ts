@@ -41,7 +41,7 @@ export const MEMBERS: Member[] = [
   { id: "m10", slug: "inoussa", name: "Dr. Inoussa", type: "Chercheur", activity: "Agronomie INERA", region: "Ouagadougou", address: "Campus de l'INERA, Ouagadougou", phone: "70 88 99 00", avatarColor: "bg-violet-600", initials: "DI", online: true },
   { id: "m11", slug: "kapitalvert", name: "Kapital Vert", type: "Investisseur", activity: "Fonds d'investissement agricole", region: "National", address: "Immeuble Fondation, Ouagadougou", phone: "70 10 20 30", avatarColor: "bg-fuchsia-600", initials: "KV", verified: true },
   { id: "m12", slug: "amaratraore", name: "Amara Traoré", type: "Étudiant", activity: "Agronomie, université de Dédougou", region: "Dédougou", address: "Campus de Dédougou", phone: "70 40 50 60", avatarColor: "bg-pink-600", initials: "AT" },
-  { id: "m13", slug: "minagri", name: "Ministère de l'Agriculture", type: "Institution publique", activity: "Politique agricole & appuis", region: "National", address: "Secrétariat général, Ouagadougou", phone: "70 70 80 90", avatarColor: "bg-blue-600", initials: "MA", verified: true },
+  { id: "m13", slug: "benagroup", name: "BENA Group", type: "Entreprise", activity: "Stratégie agricole & accompagnement", region: "National", address: "Siège social, Ouagadougou", phone: "70 70 80 90", avatarColor: "bg-blue-600", initials: "BG", verified: true },
   { id: "m14", slug: "terreverte", name: "ONG Terre Verte", type: "ONG", activity: "Développement rural", region: "National", address: "Siège ONG, Ouagadougou", phone: "70 60 70 80", avatarColor: "bg-teal-600", initials: "TV", verified: true },
   { id: "m15", slug: "admin", name: "Administrateur BENA", type: "Admin", activity: "Gestion de la plateforme", region: "National", address: "Siège BENA, Ouagadougou", phone: "70 00 00 00", avatarColor: "bg-slate-700", initials: "AD", verified: true, online: true },
 ];
@@ -302,7 +302,7 @@ export const AI_RECOMMENDATIONS: AIRecommendation[] = [
 ];
 
 export const PARTNERS = [
-  { name: "Ministère de l'Agriculture", type: "Institution" },
+  { name: "BENA Group", type: "Entreprise" },
   { name: "INERA", type: "Recherche" },
   { name: "Banque du Faso", type: "Finance" },
   { name: "ONG Terre Verte", type: "ONG" },
@@ -503,10 +503,10 @@ export function getProfileDashboardConfig(type: ProfileType): ProfileDashboardCo
 }
 
 export const PLATFORM_STATS = [
-  { label: "Membres", value: "12 480", note: "+8,2 % ce mois" },
-  { label: "Coopératives", value: "640", note: "12 régions" },
-  { label: "Transactions", value: "3 215", note: "2,4 Mds FCFA" },
-  { label: "Exploitations cartographiées", value: "9 870", note: "+312 cette semaine" },
+  { label: "Membres", value: "", note: "" },
+  { label: "Coopératives", value: "", note: "" },
+  { label: "Transactions", value: "", note: "" },
+  { label: "Exploitations cartographiées", value: "", note: "" },
 ];
 
 export const TESTIMONIALS = [
@@ -607,7 +607,7 @@ export const SEARCH_RESULTS_BY_PROFILE: Record<string, SearchResult[]> = {
   "organisation-agricole": [
     { id: "s1", title: "Appel : Mécanisation 2026", category: "Appel", meta: "120 offres", href: "/dashboard/organisation-agricole/appels" },
     { id: "s2", title: "Annonce collective : Semences certifiées", category: "Annonce", meta: "9 réponses", href: "/dashboard/organisation-agricole/annonces-collectives" },
-    { id: "s3", title: "Partenaire : Ministère de l'Agriculture", category: "Partenaire", meta: "Subventions", href: "/dashboard/organisation-agricole/partenaires" },
+    { id: "s3", title: "Partenaire : BENA Group", category: "Partenaire", meta: "Subventions", href: "/dashboard/organisation-agricole/partenaires" },
     { id: "s4", title: "Commande #CMD-552 — Fédération Riz", category: "Commande", meta: "En transit", href: "/dashboard/organisation-agricole/commandes" },
   ],
   "institution-publique": [
