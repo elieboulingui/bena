@@ -33,7 +33,8 @@ export type ProfileSlug =
   | "investisseur"
   | "etudiant"
   | "chercheur"
-  |   "institution-publique"
+  | "institution-publique"
+  | "entreprise"
   | "ong"
   | "admin";
 
@@ -242,6 +243,21 @@ export const PROFILE_DASHBOARDS: Record<ProfileSlug, ProfileDashboardMeta> = {
       { label: "Offres", value: "19", note: "2 match IA", icon: TrendingUp },
     ],
     sections: ["recherche", "candidatures"],
+  },
+  "institution-publique": {
+    slug: "institution-publique",
+    label: "Institution publique",
+    profileType: "Institution publique" as ProfileType,
+    memberSlug: "minagri",
+    tagline: "Pilotez les politiques publiques et suivez les indicateurs de la filière.",
+    primaryAction: { label: "Voir les indicateurs", href: "/dashboard/institution-publique" },
+    stats: [
+      { label: "Projets", value: "8", note: "3 en cours", icon: Building2 },
+      { label: "Partenaires", value: "24", note: "5 nouveaux", icon: Users },
+      { label: "Messages", value: "14", note: "2 non lus", icon: Bell },
+      { label: "Rapports", value: "12", note: "2 à valider", icon: Flag },
+    ],
+    sections: ["accompagnement", "partenaires"],
   },
   entreprise: {
     slug: "entreprise",
