@@ -15,6 +15,7 @@ import {
   Settings,
   Wheat,
   Package,
+  Building2,
 } from "lucide-react";
 import type { ProfileSlug } from "@/lib/dashboards";
 
@@ -37,8 +38,9 @@ export const PROFILE_TYPES: {
   { id: "etudiant", label: "Étudiant", description: "Étudiant / stagiaire", icon: UserRound },
   { id: "chercheur", label: "Chercheur", description: "Recherche agronomique", icon: Sparkles },
   { id: "institution-publique", label: "Institution publique", description: "État & collectivités", icon: Landmark },
+  { id: "entreprise", label: "Entreprise", description: "Entreprise privée", icon: Building2 },
   { id: "ong", label: "ONG", description: "Organisation non gouvernementale", icon: Users },
-  {id: "adminn", label: "Administrateur", description: "Administrateur de la plateforme", icon: ShieldCheck}
+  { id: "admin", label: "Administrateur", description: "Administrateur de la plateforme", icon: ShieldCheck }
 ];
 
 export type NavItem = {
@@ -272,6 +274,23 @@ export const PROFILE_SIDEBARS: Record<ProfileSlug, ProfileSidebar> = {
       { label: "Banque & financement", href: "/banque", icon: Landmark },
       { label: "Assurance", href: "/assurance", icon: ShieldCheck },
       { label: "Transport & logistique", href: "/transport", icon: Truck },
+    ],
+  },
+  entreprise: {
+    title: "Entreprise",
+    items: [
+      { label: "Mon tableau de bord", href: "/dashboard/entreprise/benagroup", icon: Building2 },
+      { label: "Mon profil", href: "/profil", icon: UserRound },
+      { label: "Mon réseau", href: "/reseau", icon: Users },
+      { label: "Marketplace", href: "/marketplace", icon: Store },
+      { label: "Appels & projets", href: "/appels-offres", icon: Megaphone },
+      { label: "Messagerie", href: "/messagerie", icon: MessageSquare, badge: "3" },
+      { label: "Notifications", href: "/notifications", icon: Bell, badge: "5" },
+      { label: "Documents", href: "/documents", icon: FolderOpen },
+      { label: "Banque & financement", href: "/banque", icon: Landmark },
+      { label: "Assurance", href: "/assurance", icon: ShieldCheck },
+      { label: "Transport & logistique", href: "/transport", icon: Truck },
+      { label: "Emploi & recrutement", href: "/emploi", icon: Briefcase },
     ],
   },
   ong: {
