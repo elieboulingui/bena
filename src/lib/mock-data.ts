@@ -10,6 +10,7 @@ import {
   Leaf,
   Bell,
   TrendingUp,
+  Building2,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -332,6 +333,7 @@ export const PROFILE_TYPES_VALUES = [
   "Étudiant",
   "Chercheur",
   "Institution publique",
+  "Entreprise",
   "ONG",
 ] as const;
 
@@ -379,7 +381,7 @@ export type ProfileDashboardConfig = {
   highlight: string;
 };
 
-const ICONS = { Store, Users, Bell, TrendingUp, Landmark, ShieldCheck, Truck, Briefcase, Sparkles, Wheat, Leaf } as const;
+const ICONS = { Store, Users, Bell, TrendingUp, Landmark, ShieldCheck, Truck, Briefcase, Sparkles, Wheat, Leaf, Building2 } as const;
 
 export function getProfileDashboardConfig(type: ProfileType): ProfileDashboardConfig {
   const base = {
@@ -475,6 +477,7 @@ export function getProfileDashboardConfig(type: ProfileType): ProfileDashboardCo
         highlight: "emploi",
       };
     case "Institution publique":
+    case "Entreprise":
     case "ONG":
       return {
         ...base,
@@ -621,6 +624,12 @@ export const SEARCH_RESULTS_BY_PROFILE: Record<string, SearchResult[]> = {
     { id: "s2", title: "Commande #CMD-331 — ONG Terre Verte", category: "Commande", meta: "En préparation", href: "/dashboard/agro-business/commandes" },
     { id: "s3", title: "Partenaire : TransRoute Plus", category: "Partenaire", meta: "Logistique froid", href: "/dashboard/agro-business/partenaires" },
     { id: "s4", title: "Document : Certificat HACCP", category: "Document", meta: "À renouveler", href: "/dashboard/agro-business/documents" },
+  ],
+  entreprise: [
+    { id: "s1", title: "Appel : Partenariat stratégique", category: "Appel", meta: "3 réponses", href: "/dashboard/entreprise/appels" },
+    { id: "s2", title: "Bénéficiaire : Coopérative Espoir", category: "Bénéficiaire", meta: "Suivi actif", href: "/dashboard/entreprise/beneficiaires" },
+    { id: "s3", title: "Document : Rapport d'impact", category: "Document", meta: "PDF · à jour", href: "/dashboard/entreprise/documents" },
+    { id: "s4", title: "Partenaire : Banque du Faso", category: "Partenaire", meta: "Financement", href: "/dashboard/entreprise/partenaires" },
   ],
   ong: [
     { id: "s1", title: "Bénéficiaire : Groupement de Bama", category: "Bénéficiaire", meta: "42 exploitations", href: "/dashboard/ong/beneficiaires" },
