@@ -262,7 +262,7 @@ export const PROFILE_DASHBOARDS: Record<ProfileSlug, ProfileDashboardMeta> = {
   entreprise: {
     slug: "entreprise",
     label: "Entreprise",
-    profileType: "Entreprise",
+    profileType: "Entreprise" as ProfileType,
     memberSlug: "benagroup",
     tagline: "Pilotez les appels, accompagnez les acteurs et suivez l'impact.",
     primaryAction: { label: "Publier un appel", href: "/appels-offres" },
