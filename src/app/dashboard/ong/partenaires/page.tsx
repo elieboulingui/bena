@@ -45,7 +45,7 @@ export default function PartenairesPage() {
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2">
                     <h3 className="truncate font-semibold">{m.name}</h3>
-                    {m.verified && <BadgeCheck className="size-4 text-primary" />}
+                    {m.verified && <Badge className="size-4 text-primary" />}
                   </div>
                   <p className="text-sm text-muted-foreground">{m.type}</p>
                   <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
