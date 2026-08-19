@@ -61,9 +61,7 @@ export default function HomePage() {
             {PLATFORM_STATS.map((s) => (
               <Card key={s.label} className="border-white/20 bg-white/10 text-white backdrop-blur">
                 <CardContent className="p-4">
-                  <p className="text-3xl font-bold">{s.value}</p>
                   <p className="mt-1 text-sm font-medium text-white/90">{s.label}</p>
-                  <p className="text-xs text-white/70">{s.note}</p>
                 </CardContent>
               </Card>
             ))}
